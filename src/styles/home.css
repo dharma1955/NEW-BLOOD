@@ -1,0 +1,91 @@
+.home-container {
+  display: flex;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* LEFT SIDE */
+.left-section {
+  flex: 1;
+  background: linear-gradient(135deg, #b100cc36, #ff4d4d);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px;
+}
+
+.left-section h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.left-section p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* RIGHT SIDE */
+.right-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f6f9;
+}
+
+/* CARD */
+.home-card {
+  background: white;
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  width: 500px;
+  
+  display: flex;
+  flex-direction: column;
+  gap: 25px;  
+
+}
+
+.home-card h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.home-card p {
+  margin-bottom: 25px;
+  color: #777;
+}
+
+.home-card button {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.doctor-btn {
+  background-color: #007bff;
+  color: white;
+}
+
+.doctor-btn:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+.donor-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+.donor-btn:hover {
+  background-color: #1e7e34;
+  transform: scale(1.05);
+}

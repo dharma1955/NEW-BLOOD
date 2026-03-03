@@ -1,0 +1,116 @@
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f6f9;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: linear-gradient(180deg, #cc0000, #990000);
+  color: white;
+  padding: 20px;
+}
+
+.sidebar-item {
+  margin-bottom: 20px;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.sidebar-item:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.sidebar-item.active {
+  background: white;
+  color: #cc0000;
+  font-weight: bold;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: 40px;
+}
+
+.main-content > div {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* Profile */
+.profile-section {
+  text-align: center;
+}
+
+.profile-img {
+  width: 120px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+/* Tables */
+.request-table,
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.request-table th,
+.history-table th {
+  background: #cc0000;
+  color: white;
+  padding: 12px;
+}
+
+.request-table td,
+.history-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+}
+
+/* Buttons */
+.accept-btn {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  margin-right: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.reject-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.accept-btn:hover {
+  opacity: 0.8;
+}
+
+.reject-btn:hover {
+  opacity: 0.8;
+}
+
+/* Status Colors */
+.status-accepted {
+  color: green;
+  font-weight: bold;
+}
+
+.status-rejected {
+  color: red;
+  font-weight: bold;
+}
